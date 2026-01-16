@@ -5,7 +5,7 @@ export default function Index() {
     <View
       className="text-center items-center h-screen justify-center"
     >
-      <Text className="text-9xl font-bold  text-blue-700" >Hello I am hayat</Text>
+      <Text className="text-9xl font-bold  text-green-700" >Hello I am zubaer</Text>
     </View>
   );
 }
